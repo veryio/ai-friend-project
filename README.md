@@ -1,4 +1,4 @@
-# Summary
+## Summary
 AI Friend for Loneliness is an AI chatbot that helps people in Pakistan who feel lonely. It talks in Urdu and English, listens to people, gives motivation and suggests healthy daily habits.
 
 # Problem
